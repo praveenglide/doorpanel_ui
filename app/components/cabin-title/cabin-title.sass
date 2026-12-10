@@ -1,0 +1,77 @@
+@import "../../css/_text.sass"
+@import "../../css/_colors.sass"
+
+.cabinTitleContainer
+  width: 100%
+  display: flex
+  align-items: center
+  justify-content: center
+  //height: 6rem
+  position: relative
+  //flex: 0 0 6rem
+  height: 100%
+  flex: 1
+
+.cabinTitleBackground
+  position: absolute
+  top: 0
+  left: 0
+  right: 0
+  bottom: 0
+  text-align: center
+  z-index: 2
+  //background-image: url('../../img/3-cabin-title-nytec.svg')
+  background-image: url('../../img/3-cabin-title-nytec.png')
+  background-position: center center
+  background-repeat: no-repeat
+  background-size: 100% 100%
+  @media (max-width: 799px)
+    //background-image: url('../../img/3-cabin-title-sun.svg')
+    background-image: url('../../img/3-cabin-title-sun.png')
+  &.adaTouchpointAbove
+    transform: scaleY(-1)
+
+.roomAndIcon
+  display: flex
+  align-items: center
+  justify-content: center
+  z-index: 3
+  padding: 1.5rem 14rem
+
+.icon
+  width: 4rem
+  height: 4rem
+  flex: 0 0 4rem
+  margin-left: -5rem
+  margin-right: 1rem
+  background-size: contain
+  background-position: center
+  background-repeat: no-repeat
+
+.doNotDisturbIcon
+  @extend .icon
+  background-image: url('../../img/3-dnd.svg')
+
+.serviceNowIcon
+  @extend .icon
+  background-image: url('../../img/3-servicenow.svg')
+
+.roomName
+  font-family: 'Red Hat Display'
+  font-style: normal
+  //font-weight: 700
+  font-size: 2.5rem
+  //line-height: 3.125rem
+  line-height: 4rem
+  //text-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.8)
+  font-weight: 600
+  width: 100%
+  @media (max-width: 799px)
+    font-size: 2.6666666667rem
+    //line-height: 3.3333333333rem
+    line-height: 4rem
+  &.activeRoomName
+    font-weight: 700
+
+.roomNameLine
+  word-break: break-word

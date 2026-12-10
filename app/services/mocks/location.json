@@ -1,0 +1,64 @@
+{
+  "ocean-bd1ab30f-77a7-4c6e-8f11-a1fda9f8a69c": {
+    "beacons": [],
+    "detectionEventType": "Linger",
+    "deviceId": "c93c1eb6-8555-11e4-b116-123b93f75cba-0-23731",
+    "id": "c6611d82-f18d-493c-843a-f85e44d1da75",
+    "lingerTimestamp": 1514035243608,
+    "location": {
+      "x": 13.0299571035364,
+      "y": 251.00062491351702,
+      "z": 0
+    },
+    "logicalLocation": "RegalPrincess.Deck16.Firezone02.A110.Main",
+    "mtime": 1514038604.222015,
+    "nid": 23731,
+    "previousLogicalLocation": "RegalPrincess.Deck16.Firezone02.L202.Balcony",
+    "timestamp": 1514035243608,
+    "userId": "ocean-bd1ab30f-77a7-4c6e-8f11-a1fda9f8a69c",
+    "username": "?",
+    "venueId": "PC-GP"
+  },
+  "ocean-2d84578b-f2be-4648-b1c8-b78d424567ca": {
+    "beacons": [],
+    "detectionEventType": "Linger",
+    "deviceId": "c93c1eb6-8555-11e4-b116-123b93f75cba-0-23964",
+    "id": "ae56ea99-da9e-44c3-8288-cb137e8fbd24",
+    "lingerTimestamp": 1514035244247,
+    "location": {
+      "x": 6.2265596401533,
+      "y": 172.707408895731,
+      "z": 0
+    },
+    "logicalLocation": "RegalPrincess.Deck11.Firezone03.A110.Bath",
+    "mtime": 1514038605.027083,
+    "nid": 23964,
+    "poiId": "RegalPrincess.Deck11.Firezone03.B332.Bath",
+    "previousLogicalLocation": "RegalPrincess.Deck11.Firezone03.B332.Main",
+    "timestamp": 1514035244247,
+    "userId": "ocean-2d84578b-f2be-4648-b1c8-b78d424567ca",
+    "username": "djbolt1@yahoo.com",
+    "venueId": "PC-GP"
+  },
+  "ocean-2d84578b-f2be-4648-b1c8-b78d424567cb": {
+    "beacons": [],
+    "detectionEventType": "Abandon",
+    "deviceId": "c93c1eb6-8555-11e4-b116-123b93f75cba-0-23964",
+    "id": "ae56ea99-da9e-44c3-8288-cb137e8fbd24",
+    "lingerTimestamp": 1514035244247,
+    "location": {
+      "x": 6.2265596401533,
+      "y": 172.707408895731,
+      "z": 0
+    },
+    "logicalLocation": "RegalPrincess.Deck11.Firezone03.A110.Bath",
+    "mtime": 1514038605.027083,
+    "nid": 23964,
+    "poiId": "RegalPrincess.Deck11.Firezone03.B332.Bath",
+    "previousLogicalLocation": "RegalPrincess.Deck11.Firezone03.B332.Main",
+    "timestamp": 1514035244247,
+    "userId": "ocean-2d84578b-f2be-4648-b1c8-b78d424567cb",
+    "username": "djbolt1@yahoo.com",
+    "venueId": "PC-GP"
+  }
+}

@@ -1,0 +1,122 @@
+@import "../../css/_text.sass"
+@import "../../css/_colors.sass"
+@import "../../css/_common.sass"
+
+.cabinOccupantsContainer
+  display: flex
+  flex-wrap: wrap
+  width: 100%
+  //padding: 0 0.75rem
+  //margin-top: 3rem
+  padding: 3rem 0.75rem
+  @media (max-width: 799px)
+    padding: 3.3333333333rem 1.6666666667rem
+  &.singleGuest
+    justify-content: center
+    .cabinOccupantInfo
+      justify-content: center
+    .cabinOccupantsNames
+      flex: 0 0 auto
+
+.cabinOccupantContainer
+  flex: 0 0 50%
+  min-width: 0
+  //padding: 0 1.25rem 0.75rem 1.25rem
+  padding: 0 1.25rem 1.5rem 1.25rem
+  @media (max-width: 799px)
+    padding: 0 1rem 1.3333333333rem 1rem
+
+.cabinOccupantInfo
+  display: flex
+  align-items: center
+  // new
+  justify-content: flex-start
+
+.cabinOccupantsNames
+  @include ellipsis
+  text-transform: capitalize
+  //display: inline-block
+  text-align: left
+  // new
+  padding-left: 1rem
+  font-family: 'Red Hat Display'
+  font-style: normal
+  //font-weight: 700
+  font-size: 2.5rem
+  line-height: 4rem // otherwise lowercase g gets cut off
+  flex: 1 1 auto
+  font-weight: 600
+  letter-spacing: 0.009375rem
+  // ada changes https://www.figma.com/file/hRyTH2o7CYT0owzo4v6IWt?node-id=304:37339&mode=design#689216648
+  // adapting size recommendations though it's unclear what 24px refers to. I'm just gonna
+  // copy the styles I feel like is missing, in this case, the 24px I'm guessing refers to the
+  // bottom margin since the rest of the features are >24px
+  @media (max-width: 799px)
+    font-size: 2.6666666667rem
+    line-height: 3.3333333333rem
+    letter-spacing: 0.01666666667rem
+
+
+
+.cabinOccupantsLevels
+  padding: 0
+  //width: 4.5rem
+  //height: 4.5rem
+  border-radius: 50%
+  // new
+  //width: 2.25rem
+  //height: 2.25rem
+  width: 4rem
+  height: 4rem
+  flex: 0 0 4rem
+  // ada changes https://www.figma.com/file/hRyTH2o7CYT0owzo4v6IWt?node-id=304:37339&mode=design#689216648
+  @media (max-width: 799px)
+    width: 3.3333333333rem
+    height: 3.3333333333rem
+    flex: 0 0 3.3333333333rem
+
+.cabinOccupantsLevels.gold
+  @include loyaltyIcon('../../img/loyalty/new-gold.svg')
+.cabinOccupantsLevels.ruby
+  @include loyaltyIcon('../../img/loyalty/new-ruby.svg')
+.cabinOccupantsLevels.platinum
+  @include loyaltyIcon('../../img/loyalty/new-platinum.svg')
+.cabinOccupantsLevels.elite
+  @include loyaltyIcon('../../img/loyalty/new-elite.svg')
+.cabinOccupantsLevels.blue
+  @include loyaltyIcon('../../img/loyalty/new-base.svg')
+.cabinOccupantsLevels.base
+  @include loyaltyIcon('../../img/loyalty/new-base.svg')
+.cabinOccupantsLevels.clubPrincess
+  @include loyaltyIcon('../../img/loyalty/new-club-princess.svg')
+
+.cabinOccupantsLevels.goldCapt
+  @include loyaltyIcon('../../img/loyalty/new-gold-capt.svg')
+.cabinOccupantsLevels.rubyCapt
+  @include loyaltyIcon('../../img/loyalty/new-ruby-capt.svg')
+.cabinOccupantsLevels.platinumCapt
+  @include loyaltyIcon('../../img/loyalty/new-platinum-capt.svg')
+.cabinOccupantsLevels.eliteCapt
+  @include loyaltyIcon('../../img/loyalty/new-elite-capt.svg')
+
+
+.logo
+  display: flex
+  align-items: center
+  justify-content: center
+  width: 100%
+  width: 60vw
+  margin: 7rem auto
+
+.seaWitch
+  width: 50%
+  height: 9rem
+  background-image: url('../../img/princess_logo.svg')
+  background-repeat: no-repeat
+  background-size: contain
+
+.guestOutsideStateroom .cabinOccupantsLevels
+  opacity: 0.5
+
+.guestInStateroom .cabinOccupantsLevels
+  opacity: 1

@@ -1,0 +1,311 @@
+{
+  "id": "BAFFF37BF43B4CE6BAB62AA4015498A8",
+  "queryreference": null,
+  "type": {
+      "id": "0553BFF99A7C41DC8373310B11E38445",
+      "type": "collection"
+  },
+  "lastupdated": 1507158077,
+  "version": 3,
+  "data": {
+      "default_language": "en",
+      "origin": "xicms/exm",
+      "use_detail_page": true,
+      "hidden_from_search": false,
+      "layout": "default",
+      "localizations": {
+          "zh-Hans": {},
+          "nl": {},
+          "en": {
+              "title": "Images Collection"
+          },
+          "fr": {},
+          "de": {},
+          "ja": {},
+          "es": {}
+      },
+      "name": "Images Collection",
+      "contentList": [
+          {
+              "idref": "7E471B9093E84F5CA677C7269A87CDB2"
+          },
+          {
+              "idref": "F8799C2613CB400589F8E22D2810AD46"
+          },
+          {
+              "idref": "34E613CA5ED64B58BC6B461BDD315DC2"
+          },
+          {
+              "idref": "D619A89E34CF4ADFAD676B36959E0996"
+          },
+          {
+              "idref": "E8DBE4853704445B9503798F0D830BF4"
+          },
+          {
+              "idref": "B17B7D3239DE47468ECEA27763FF6F95"
+          }
+      ]
+  },
+  "references": {
+      "34E613CA5ED64B58BC6B461BDD315DC2": {
+          "id": "34E613CA5ED64B58BC6B461BDD315DC2",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1499461568,
+          "version": 1,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "title": "Birthday Background Fireworks",
+                      "source": {
+                          "fileref": "0503CB20614A4A1389CE6044D7131C10",
+                          "path": "/img/birthday-background-2.gif",
+                          "md5": "375fe125f882af92a9a6a426ede84316",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/img/birthday-background-2.gif",
+                              "width": 800,
+                              "height": 1280,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 3710030
+                      }
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Birthday Background Fireworks"
+          }
+      },
+      "7E471B9093E84F5CA677C7269A87CDB2": {
+          "id": "7E471B9093E84F5CA677C7269A87CDB2",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1502224435,
+          "version": 1,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "title": "Background Gif",
+                      "source": {
+                          "fileref": "7E25870A56954CF992160510F7D0AD19",
+                          "path": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/7E25870A56954CF992160510F7D0AD19/default-background-2.gif",
+                          "md5": "3928a5b420dd45ab90e399ee203c455b",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/7E25870A56954CF992160510F7D0AD19/rs4_thumbnail/default-background-2.gif",
+                              "width": 800,
+                              "height": 1280,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 30985413
+                      }
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Background Gif"
+          }
+      },
+      "B17B7D3239DE47468ECEA27763FF6F95": {
+          "id": "B17B7D3239DE47468ECEA27763FF6F95",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1507157831,
+          "version": 1,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "source": {
+                          "fileref": "C9AA80E41C1149668C4B61F1662884D0",
+                          "path": "/img/default.png",
+                          "md5": "40c3c0b92b58f702a2900feb7772a0dc",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/img/default.png",
+                              "width": 200,
+                              "height": 200,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 7901
+                      },
+                      "title": "default_img"
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Default Image"
+          }
+      },
+      "D619A89E34CF4ADFAD676B36959E0996": {
+          "id": "D619A89E34CF4ADFAD676B36959E0996",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1499461479,
+          "version": 1,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "source": {
+                          "fileref": "3E74829ECF6242898B50F2BE9A4ADC2E",
+                          "path": "/img/default-background-static.png",
+                          "md5": "ca09aae0a0279f32591da03014d882da",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/img/default-background-static.png",
+                              "width": 1440,
+                              "height": 1057,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 282096
+                      },
+                      "title": "Static Background"
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Static Background"
+          }
+      },
+      "E8DBE4853704445B9503798F0D830BF4": {
+          "id": "E8DBE4853704445B9503798F0D830BF4",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1500946405,
+          "version": 4,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "title": "Test Change Background Image",
+                      "source": {
+                          "fileref": "7C09E831CA504F92AAFC84FACC2CC5A0",
+                          "path": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/7C09E831CA504F92AAFC84FACC2CC5A0/ocean%20medallion%20close-up%20-%20guest%20opening%20stateroom%20door-crop.png",
+                          "md5": "8642136ce43ee19c938556a9d07d24ab",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/7C09E831CA504F92AAFC84FACC2CC5A0/rs4_thumbnail/ocean%20medallion%20close-up%20-%20guest%20opening%20stateroom%20door-crop.png",
+                              "width": 800,
+                              "height": 1280,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 1801362
+                      },
+                      "source_original": {
+                          "fileref": "A9E77E8F51284F3A8FFF8BC1ACB59734",
+                          "path": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/A9E77E8F51284F3A8FFF8BC1ACB59734/ocean%20medallion%20close-up%20-%20guest%20opening%20stateroom%20door.jpg",
+                          "md5": "ae014e2953718615c541cc57c4e530b5",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/A9E77E8F51284F3A8FFF8BC1ACB59734/rs4_thumbnail/ocean%20medallion%20close-up%20-%20guest%20opening%20stateroom%20door.jpg",
+                              "width": 6720,
+                              "height": 4480,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 16302186
+                      }
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Test Change Background Image"
+          }
+      },
+      "F8799C2613CB400589F8E22D2810AD46": {
+          "id": "F8799C2613CB400589F8E22D2810AD46",
+          "queryreference": null,
+          "type": {
+              "id": "075D657C1190408EA181B99797F25686",
+              "type": "image"
+          },
+          "lastupdated": 1499461533,
+          "version": 1,
+          "data": {
+              "default_language": "en",
+              "origin": "xicms/exm",
+              "use_detail_page": false,
+              "mature_content": false,
+              "localizations": {
+                  "zh-Hans": {},
+                  "nl": {},
+                  "en": {
+                      "title": "Birthday Background Bubbles",
+                      "source": {
+                          "fileref": "A5BA1DE1C8734159A31367BFDD0DD414",
+                          "path": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/A5BA1DE1C8734159A31367BFDD0DD414/birthday-02-background-2.gif",
+                          "md5": "c4c5a93c76a2076109e8aa852eeb75ad",
+                          "type": "image",
+                          "data": {
+                              "thumbnail": "/uploads/v2/image/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/A5BA1DE1C8734159A31367BFDD0DD414/rs4_thumbnail/birthday-02-background-2.gif",
+                              "width": 800,
+                              "height": 1280,
+                              "state": "COMPLETE"
+                          },
+                          "filesize": 6827949
+                      }
+                  },
+                  "fr": {},
+                  "de": {},
+                  "ja": {},
+                  "es": {}
+              },
+              "name": "Birthday Background Bubbles"
+          }
+      }
+  },
+  "etag": "6172ca1b745b870cd0ebf91c0443e913"
+}

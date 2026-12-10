@@ -1,0 +1,294 @@
+
+.princess-prizes
+    display: flex
+    flex-direction: column
+    height: 100%
+    background-size: cover
+    background-position: center center
+    //padding: 2rem 2rem 5rem 2rem
+    box-sizing: border-box
+    align-items: center
+    //background: linear-gradient(180deg, #00538b 38.02%, #2eb0fb 100%), #FFFFFF
+    position: relative
+    font-family: 'Red Hat Display'
+    margin: auto
+    width: 100%
+    height: 100%
+    height: auto
+    flex: 1
+    //padding: 4rem
+    padding-top: 1.25rem
+    padding-bottom: 3rem
+
+.princess-prizes:before, .princess-prizes:after
+    content: ''
+    display: block
+    position: absolute
+    top: 0
+    right: 0
+    bottom: 0
+    left: 0
+    background-repeat: no-repeat
+    background-size: 100%
+    background-position: bottom
+    pointer-events: none
+    z-index: 0
+
+.princess-prizes > *
+    z-index: 1
+
+.princess-prizes-chevron-up:after
+    //background-image: url('../img/sweeps/chevron-up.png')
+
+.princess-prizes-chevron-down:after
+    //background-image: url('../img/sweeps/chevron-down.png')
+
+.princess-prizes--dismiss
+    display: flex
+    align-items: center
+    margin-bottom: 1.5rem
+    position: absolute
+    top: 1.5rem
+    left: 50%
+    border-radius: 2rem
+    border: .125rem solid #fff
+    padding: .375rem 1rem .375rem 2.25rem
+    transform: translateX(-50%)
+
+.princess-prizes--dismiss-wide
+    display: flex
+    align-items: center
+    margin-bottom: 1.5rem
+    position: absolute
+    top: 1.5rem
+    left: 6rem
+    right: 6rem
+    border-radius: 2rem
+    border: .125rem solid #fff
+    padding: .75rem 2.25rem
+    justify-content: center
+    z-index: 2
+    position: static
+    order: 2
+    cursor: pointer
+    
+.princess-prizes--dismiss-copy
+    font-size: 1.875rem
+    line-height: 2.25rem
+    color: #fff
+    font-family: 'Red Hat Display'
+
+.princess-prizes--dismiss-icon
+    width: 3rem
+    margin-left: 1.5rem
+
+.princess-prizes--content
+    flex: 1
+    display: flex
+    flex-direction: column
+    align-items: center
+    //justify-content: flex-end
+    width: 37.5rem
+
+.princess-prizes--spacer
+    flex: 1
+
+.princess-prizes--banner
+    width: 37.5rem
+    margin: 5rem auto 0 auto
+
+.princess-prizes-chevron-up .princess-prizes--content
+    margin-bottom: 16.25rem
+
+.princess-prizes-chevron-down .princess-prizes--content
+    margin-bottom: 6.25rem
+
+.princess-prizes--loading
+    display: flex
+    flex-direction: column
+    align-items: center
+
+.princess-prizes--loading-copy
+    color: #fff
+    letter-spacing: 0.335em
+    text-align: center
+    font-size: 1.5rem
+
+.princess-prizes--loading-img
+    width: 17.3125rem
+
+.princess-prizes--copy
+    text-align: center
+    font-size: 2.25rem
+    line-height: 3.125rem
+    //margin: 0 2rem 2rem
+    font-family: 'Red Hat Display'
+    font-style: normal
+    //font-weight: 700
+    font-size: 2.5rem
+    line-height: 3.125rem
+    color: #F9F9F9
+    //text-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.8)
+    font-weight: 600
+    //text-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.8)
+
+.princess-prizes--copy-light
+    text-align: center
+    font-size: 2.25rem
+    line-height: 3.125rem
+    //margin-bottom: 2rem
+    font-family: 'Red Hat Display'
+    //font-style: normal
+    //font-weight: 350
+    font-weight: normal
+    font-size: 2rem
+    line-height: 2.5rem
+    text-align: center
+    color: #F9F9F9
+    //text-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.8)
+    text-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.8)
+
+.princess-prizes--copy-sm
+    font-family: 'Red Hat Display'
+    font-style: normal
+    //font-weight: 700
+    font-size: 2rem
+    line-height: 2.5rem
+    color: #F9F9F9
+    //text-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.8)
+    text-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.8)
+    font-weight: 600
+    letter-spacing: 0.009375rem
+    text-align: center
+    
+
+.didntWinMessage
+    margin-bottom: 5rem
+
+.princess-prizes--note
+    text-align: center
+    font-size: 1.5rem
+    line-height: 1.8125rem
+    color: #fff
+    opacity: 0.8
+    margin: 0 7.5rem 2.5rem 7.5rem
+
+.princess-prizes--medallion-src
+    width: 37rem
+
+.princess-prizes--heading
+    font-size: 3rem
+    line-height: 3.875rem
+    text-align: center
+    color: #fff
+    margin-bottom: 2.5rem
+
+.princess-prizes--winner-src
+    width: 38.6875rem
+
+.princess-prizes--subheading
+    font-size: 2.625rem
+    line-height: 120%
+    text-align: center
+    color: #FFFFFF
+    text-transform: uppercase
+
+.princess-prizes--btn-wrap
+    background-image: url('../img/sweeps/sparkle.png')
+    padding: 2.625rem 0 4rem 0
+    width: 100%
+    display: flex
+    justify-content: center
+    background-size: 100%
+
+.princess-prizes--btn
+    display: flex
+    align-self: center
+    align-items: center
+    justify-content: center
+    font-family: 'Red Hat Display'
+    position: relative
+    color: #F9F9F9
+    font-size: 2.5rem
+    line-height: 3.125rem
+    //font-weight: 700
+    font-style: normal
+    width: 21.375rem
+    height: 8rem
+    background: linear-gradient(180deg, #4BCAFA -23.21%, #002EDB 118.21%)
+    box-shadow: 0 0.75rem 1.5rem -1rem rgba(0, 34, 120, 0.15)
+    border-radius: 4rem
+    cursor: pointer
+    font-weight: 600
+
+.princess-prizes--btn-wrap .princess-prizes--btn:after
+    display: none
+
+.princess-prizes--winner-src
+    width: 38.6875rem
+
+.princess-prizes--prize
+    display: flex
+    //width: calc(100% + 4rem)
+    justify-content: center
+    //margin-bottom: 2rem
+    margin-bottom: 3rem
+    //width: 75vw
+    width: 100%
+    > img
+        width: 100%
+
+.sweepsBtnAndLoading
+
+.sweepsBtn
+    //width: 30.375rem
+    //height: 16.375rem
+    display: flex
+    align-items: center
+    justify-content: center
+    //background-image: url('../img/3-sparkles-message.svg')
+    //background-size: contain
+    //background-position: center
+    //background-repeat: no-repeat
+    margin: 0 auto
+    cursor: pointer
+    &.BUSY, &.UNENROLLED
+        //background: linear-gradient(180deg, #0077BA 0%, #002F50 100%)
+    &.LOSE, &.UNDERAGE_GUEST
+        //background: linear-gradient(180deg, #503E00 0%, #BA7000 100%)
+    &.DISABLED
+        //background: linear-gradient(180deg, #A3A3A3 0%, #003961 100%)
+    &.CASINO_CLOSED
+        //background: linear-gradient(180deg, #002F50 0%, #005C8F 100%)
+    //width: 39.125rem
+    //height: 14.25rem
+
+.sweepsBtnText
+    //text-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.8)
+    font-family: 'Red Hat Display'
+    font-style: normal
+    color: #F9F9F9
+    font-weight: 600
+    //font-size: 2.25rem
+    //line-height: 3.125rem
+    text-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.8)
+    font-size: 2rem
+    line-height: 2.5rem
+
+
+.sweepsLoading
+
+.sweepsLoadingImg
+    width: 20.75rem
+    margin: 0 auto
+
+.sweepsBtnAndLoading
+    position: relative
+
+.sparklesImage
+    position: absolute
+    top: 50%
+    left: 50%
+    transform: translate(-50%, -50%)
+    width: 34.125rem
+    pointer-events: none

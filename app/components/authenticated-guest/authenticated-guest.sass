@@ -1,0 +1,44 @@
+@import "../../css/_text.sass"
+@import "../../css/_colors.sass"
+
+.container
+  position: relative
+  display: flex
+  align-items: center
+  justify-content: flex-end
+  margin: 0 2rem 2rem 2rem
+  text-align: center
+
+.image
+  position: relative
+  width: 19rem
+  margin: auto
+
+.small
+  width: 11rem
+
+.large
+  //width: 14rem
+  width: 12rem
+
+.extraLarge
+  //width: 16rem
+  width: 13.25rem
+
+.name
+  @include display-light-small
+  text-transform: capitalize
+  position: absolute
+  bottom: -4rem
+  overflow: visible
+  line-height: 2rem
+  white-space: nowrap
+  overflow: hidden
+  text-overflow: ellipsis
+  margin: 0
+  &:empty
+    display: none
+
+.lastName
+  @extend .name
+  bottom: -6rem

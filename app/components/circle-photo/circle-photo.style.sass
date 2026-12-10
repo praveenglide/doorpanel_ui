@@ -1,0 +1,89 @@
+@import "../../css/_text.sass"
+@import "../../css/_colors.sass"
+@import "../../css/_common.sass"
+
+.photo, .photoImgContainer
+  position: relative
+  display: flex
+  //align-items: flex-end
+  justify-content: center
+  width: 10rem
+  height: 10rem
+  border-radius: 100%
+  //border: .5625rem solid $circle-border
+  animation: fade 1s 1
+  align-items: center
+
+.small
+  width: 11rem
+  height: 11rem
+
+.large
+  //width: 14rem
+  //height: 14rem
+  width: 12rem
+  height: 12rem
+
+.extraLarge
+  //width: 16rem
+  //height: 16rem
+  width: 13.25rem
+  height: 13.25rem
+
+@keyframes fade
+  0%
+    opacity: 0
+  100%
+    opacity: 1
+
+.glowContainer
+  position: absolute
+  top: 0
+  left: 0
+  right: 0
+  bottom: 0
+  display: flex
+  align-items: center
+  justify-content: center
+
+.glowImg
+  position: absolute
+  top: 50%
+  left: 50%
+  transform: translate(-50%, -50%)
+  width: 63rem
+  pointer-events: none
+  @media (max-width: 799px)
+    width: 69rem
+
+.photoImg
+  width: 100%
+  height: 100%
+  border-radius: 100%
+  z-index: 2
+  //background-image: url('../../img/default.png')
+  background-position: center
+  background-size: contain
+  filter: drop-shadow(0 0 3.75rem #4BCAFA)
+  // new
+  object-fit: cover
+
+.levelBadge
+  margin: 0
+  border-radius: 50%
+  position: absolute
+  bottom: -2rem
+  width: 5rem
+  height: 5rem
+  box-shadow: 0 0.06rem 0.06rem 0.06rem rgba(0, 0, 0, 0.25)
+  &.gold
+    @include loyaltyIcon('../../img/loyalty/new-gold.svg', $loyalty-badge-color)
+  &.ruby
+    @include loyaltyIcon('../../img/loyalty/new-ruby.svg', $loyalty-badge-color)
+  &.platinum
+    @include loyaltyIcon('../../img/loyalty/new-platinum.svg', $loyalty-badge-color)
+  &.elite
+    @include loyaltyIcon('../../img/loyalty/new-elite.svg', $loyalty-badge-color)
+  &.blue
+    @include loyaltyIcon('../../img/loyalty/new-base.svg')
+    box-shadow: none

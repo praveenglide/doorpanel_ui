@@ -1,0 +1,14 @@
+
+# root@AccessPanel-C429:~# cat /etc/systemd/system/panel-ui.service 
+[Unit]
+Description=Door Panel UI
+After=rc-local.service
+
+[Service]
+ExecStartPre=/bin/sleep 25
+ExecStart=/opt/panel-ui/run-ui.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,169 @@
+{
+    "config": {
+        "image": {
+            "unlimited-resolutions": false
+        }
+    },
+    "pages": {
+        "id": "0A716CE85E004C02890D67A922E407E6",
+        "name": "Door Panel Pages Collection",
+        "content-list": [
+            {
+                "default-language": "en",
+                "name": "Door Panel Page",
+                "localizations": {
+                    "en": {
+                        "labels": [
+                            {
+                                "id": "",
+                                "name": "welcome",
+                                "value": {
+                                    "text": "welcome to your room",
+                                    "text-format": "text/plain"
+                                }
+                            }
+                        ]
+                    }
+                },
+                "image-assets": [],
+                "models": [
+                    {
+                        "localizations": {},
+                        "name": "Door Panel Page Model",
+                        "attributes": [
+                            {
+                                "name": "static_background_id",
+                                "value": "D619A89E34CF4ADFAD676B36959E0996"
+                            },
+                            {
+                                "name": "birthday_bubbles_id",
+                                "value": "F8799C2613CB400589F8E22D2810AD46"
+                            },
+                            {
+                                "name": "birthday_fireworks_id",
+                                "value": "34E613CA5ED64B58BC6B461BDD315DC2"
+                            },
+                            {
+                                "name": "background_gif_id",
+                                "value": "7E471B9093E84F5CA677C7269A87CDB2"
+                            },
+                            {
+                                "name": "images_collection",
+                                "value": "BAFFF37BF43B4CE6BAB62AA4015498A8"
+                            },
+                            {
+                                "name": "door_locked",
+                                "value": "Door locked"
+                            },
+                            {
+                                "id": "",
+                                "name": "door_unlocked",
+                                "value": "Door unlocked"
+                            },
+                            {
+                              "name": "or_touch_medallion_card_to_target_below",
+                              "value": "Or Touch medallion/card to target below"
+                            },
+                            {
+                              "name": "for_reentry_touch_medallion_card_to_the_target_below",
+                              "value": "For reentry touch medallion/card to the target below"
+                            },
+                            {
+                              "name": "turn_door_handle_to_enter",
+                              "value": "Turn door handle to enter"
+                            },
+                            {
+                                "name": "default_img",
+                                "value": "B17B7D3239DE47468ECEA27763FF6F95"
+                            },
+                            {
+                                "name": "princess_logo",
+                                "value": "79EB82533C564554B74AA00E5EC839D1"
+                            },
+                            {
+                                "name": "lockscreen_welcome",
+                                "value": "Welcome"
+                            },
+                            {
+                                "name": "not_available",
+                                "value": "Not Available"
+                            },
+                            {
+                                "name": "access_denied",
+                                "value": "Access Denied"
+                            },
+                            {
+                                "name": "connection_error",
+                                "value": "Error connecting to GXI cloud"
+                            },
+                            {
+                                "name": "do_not_disturb",
+                                "value": "Do Not Disturb"
+                            },
+                            {
+                                "name": "dnd_24hr_message",
+                                "value": "Do Not Disturb is set for 24 hours."
+                            },
+                            {
+                                "name": "dnd_options_message",
+                                "value": "You can manually turn it off at any time."
+                            },
+                            {
+                                "name": "unable_to_set_dnd",
+                                "value": "Unable to set do not disturb status"
+                            },
+                            {
+                                "name": "set_dnd",
+                                "value": "Set Do Not Disturb"
+                            },
+                            {
+                                "name": "cancel_steward",
+                                "value": "Cancel Steward Service"
+                            },
+                            {
+                                "name": "call_steward",
+                                "value": "Call Steward Service"
+                            },
+                            {
+                                "name": "unable_to_request_service",
+                                "value": "Unable to request room service"
+                            },
+                            {
+                                "name": "unable_to_cancel_service",
+                                "value": "Unable to cancel room service"
+                            },
+                            {
+                                "name": "loading",
+                                "value": "Loading..."
+                            },
+                            {
+                                "name": "cannot_fetch_cabin",
+                                "value": "Cannot retrieve cabin attributes from XOS"
+                            },
+                            {
+                                "name": "place_your_cruise_card_here",
+                                "value": "Place Your Cruise Card Here"
+                            },
+                            {
+                                "name": "access_granted",
+                                "value": "Access Granted"
+                            },
+                            {
+                                "name": "unable_to_read_cruise_card",
+                                "value": "Unable To Read Cruise Card"
+                            }
+                        ],
+                        "id": "D2B7730559A641B8A9B82D5FC64BEC56"
+                    }
+                ],
+                "id": "BBF99B0F44FF4D8FBE48B80CA48A7B55"
+            }
+        ],
+        "default-language": "en",
+        "localizations": {
+            "en": {
+                "title": "Door Panel Pages Collection"
+            }
+        }
+    }
+}

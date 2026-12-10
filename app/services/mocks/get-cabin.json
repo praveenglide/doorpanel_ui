@@ -1,0 +1,95 @@
+{
+  "property-code": "PC-GP",
+  "cabin-version": "4",
+  "cabin-attributes-lst": [
+      {
+          "cabin-number": "C407",
+          "cabin-version": "4",
+          "cabin-priority": "00165",
+          "cabin-status": "fgod",
+          "room-type": "GUEST",
+          "safety-station": "B",
+          "category": "DC",
+          "category-description": "DELUXE BALCONY-3RD SOFABD & SOME 1 UPPR-ADJ    AVG 233 SQ FT",
+          "deck-number": "16",
+          "deck-name": "LIDO",
+          "ship-location": "FORWARD-MIDSHIP",
+          "port-starboard": "PORT",
+          "total-berths": "4",
+          "lower-berths": "2",
+          "bed-configuration": "Twin",
+          "upper-berth-configuration": "PULL-DOWN",
+          "fire-zone": "L2",
+          "door-width": "23",
+          "cabin-size": "222",
+          "wheelchair-accessible": "N",
+          "lift-access": "Y",
+          "bathroom-type": "SHOWER",
+          "category-meta": "BALCONY",
+          "cabin-description": "DELUXE OUTSIDE",
+          "guests": [
+              {
+                  "uiid": "ocean-a780e16f-155c-4b1f-8a7b-c0b39b143a6f1",
+                  "isolation-flag": false,
+                  "do-not-disturb": false,
+                  "check-in-status": "CheckedIn",
+                  "first-name": "John",
+                  "last-name": "Doe",
+                  "loyalty-level": "elite",
+                  "celebrations": {
+                      "own-celebrations": [
+                          {
+                            "uiid": "ocean-a780e16f-155c-4b1f-8a7b-c0b39b143a6f1",
+                            "celebration-type": "jj",
+                            "date-time": "2018-07-29T12:30:00",
+                            "associated-uiids": [
+                              "ocean-a780e16f-155c-4b1w-8a7b-c0b39b143a6f2"
+                            ]
+                          }
+                      ]
+                  }
+              },
+              {
+                  "uiid": "ocean-a780e16f-155c-4b1w-8a7b-c0b39b143a6f2",
+                  "isolation-flag": false,
+                  "do-not-disturb": false,
+                  "check-in-status": "CheckedIn",
+                  "first-name": "Maria",
+                  "last-name": "Doe",
+                  "loyalty-level": "ruby",
+                  "celebrations": {
+                    "own-celebrations": [{
+                      "uiid": "ocean-a780e16f-155c-4b1w-8a7b-c0b39b143a6f2",
+                      "date-time": "2018-07-30T12:30:00",
+                      "celebration-type": "Birthday"
+                    }]
+                  }
+              },
+              {
+                  "uiid": "ocean-a780e16f-155c-4b1f-8a4b-c0b39bf43a6f3",
+                  "isolation-flag": false,
+                  "do-not-disturb": false,
+                  "check-in-status": "CheckedIn",
+                  "first-name": "Mario",
+                  "last-name": "Hernandez Fernandez",
+                  "loyalty-level": "platinum",
+                  "celebrations": {}
+              },
+              {
+                  "uiid": "ocean-d57c03c6-5233-4029-84b6-1828ad5e9dcf",
+                  "isolation-flag": false,
+                  "do-not-disturb": false,
+                  "check-in-status": "CheckedIn",
+                  "first-name": "Jane",
+                  "last-name": "Doe Hernandez",
+                  "loyalty-level": "gold",
+                  "celebrations": {}
+                }
+          ],
+          "available-bed-configuration": [
+              "Twin",
+              "Queen"
+          ]
+      }
+  ]
+}

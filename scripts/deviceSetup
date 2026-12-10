@@ -1,0 +1,21 @@
+#!/bin/bash
+
+# This script will install all necessary dependenices on a new doorlock panel that are required to run the Guest Compass Door UI application
+
+echo "Removing previous versions of node and npm"
+yes Y | sudo apt-get purge nodejs*
+yes Y | sudo apt-get purge node*
+echo "Installing doorlock application dependencies"
+touch /etc/apt/sources.list.d/nodesource.list
+echo "deb https://deb.nodesource.com/node_8.x xenial main" >> /etc/apt/sources.list.d/nodesource.list
+echo "deb-src https://deb.nodesource.com/node_8.x xenial main" >> /etc/apt/sources.list.d/nodesource.list
+curl -s https://deb.nodesource.com/gpgkey/nodesource.gpg.key | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install nodejs
+sudo ln -s "$(which nodejs)" /usr/bin/node
+sudo apt-get install jq
+echo "node and npm versions installed:"
+node -v
+npm -v
+echo "jq version installed:"
+jq --version

@@ -1,0 +1,5 @@
+#!/bin/bash
+
+# Starts the Nytec doorlock script that is necessary to run in the background of the doorlock UI Application and detect medallions in range
+
+cd /home/root/Carnival && ./doorlock

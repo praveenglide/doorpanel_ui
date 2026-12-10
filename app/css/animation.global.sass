@@ -1,0 +1,16 @@
+\:global
+  .fade-in-out-enter,
+  .fade-in-out-appear
+    opacity: 0.01
+
+  .fade-in-out-enter.fade-in-out-enter-active,
+  .fade-in-out-appear.fade-in-out-appear-active
+    opacity: 1
+    transition: opacity 500ms ease-in
+
+  .fade-in-out-leave
+    opacity: 1
+
+  .fade-in-out-leave.fade-in-out-leave-active
+    opacity: 0.01
+    transition: opacity 300ms ease-in

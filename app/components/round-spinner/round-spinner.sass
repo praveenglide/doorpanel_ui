@@ -1,0 +1,57 @@
+@import "../../css/_text.sass"
+@import "../../css/_colors.sass"
+
+.container
+	position: relative
+	width: 11rem
+	height: 11rem
+	//margin: 1rem 2rem
+	//margin: 2rem
+	margin: 0 2rem
+
+.placeholder
+	position: absolute
+	display: flex
+	border-radius: 50%
+	align-items: center
+	justify-content: center
+	img
+		width: 90%
+		height: 90%
+
+.loader, .loader:after
+	border-radius: 50%
+	width: 11rem
+	height: 11rem
+
+.loader
+	position: absolute
+	border-top: .5rem solid $bubbleBg
+	border-right: .5rem solid $bubbleBg
+	border-bottom: .5rem solid $bubbleBg
+	border-left: .5rem solid $circle-border
+	transform: translateZ(0)
+	animation: load 2s infinite linear
+
+@keyframes load
+	0%
+		transform: rotate(0deg)
+	100%
+		transform: rotate(360deg)
+
+
+.small
+	width: 11rem
+	height: 11rem
+
+.large
+	//width: 14rem
+	//height: 14rem
+	width: 12rem
+	height: 12rem
+
+.extraLarge
+	//width: 16rem
+	//height: 16rem
+	width: 13.5rem
+	height: 13.5rem

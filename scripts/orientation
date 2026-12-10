@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# This script will properly configure both the screen orientation and touch orientation needed to correctly support the Guest Compass Door UI Application
+
+xinput set-prop 'PenMount I2C Touch Screen' 'Coordinate Transformation Matrix' 0 -1 1 1 0 0 0 0 1
+xrandr -o left

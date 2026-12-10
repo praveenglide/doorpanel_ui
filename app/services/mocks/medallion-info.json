@@ -1,0 +1,16 @@
+{
+  "app-user-id": "c93c1eb6-8555-11e4-b116-123b93f75cba-0-6558",
+  "app-id": "TridentMedallion_1.0",
+  "platform": "WEARABLE",
+  "tags": {
+      "hardware-id": "M-0-6558",
+      "bluetooth-major": "0",
+      "bluetooth-minor": "6558",
+      "nfc-id": "058EE006132C78",
+      "status": "ACTIVE",
+      "status-reason": "ASSIGNED",
+      "sku": "M02SLPBPCOC",
+      "property-stay-id": "e6af3024-327d-4312-bafa-56dcc1b89a30"
+  },
+  "user-id": "ocean-a780e16f-155c-4b1f-8a7b-c0b39b143a6f"
+}
